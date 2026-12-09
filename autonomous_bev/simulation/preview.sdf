@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <!-- Stationary envelope only: not a dynamics model. -->
+  <model name="bev_envelope"><static>true</static><pose>0 0 0.45 0 0 0</pose>
+    <link name="body">
+      <visual name="envelope"><geometry><box><size>3.221 1.571 0.25</size></box></geometry></visual>
+      <collision name="envelope"><geometry><box><size>3.221 1.571 0.25</size></box></geometry></collision>
+    </link>
+  </model>
+</sdf>

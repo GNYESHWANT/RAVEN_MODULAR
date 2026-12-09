@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<robot name="bev_preview" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="base_footprint"/>
+  <link name="base_link">
+    <visual><geometry><box size="3.221 1.571 0.25"/></geometry></visual>
+    <collision><geometry><box size="3.221 1.571 0.25"/></geometry></collision>
+  </link>
+  <joint name="body_mount" type="fixed"><parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 0.45"/></joint>
+  <!-- Preview only: zero translations are placeholders, not calibrated extrinsics. -->
+  <xacro:macro name="mount" params="id">
+    <link name="${id}"/><joint name="${id}_mount" type="fixed"><parent link="base_link"/><child link="${id}"/></joint>
+  </xacro:macro>
+  <xacro:mount id="imu_link"/>
+  <xacro:mount id="camera_front"/>
+  <xacro:mount id="camera_rear"/>
+  <xacro:mount id="camera_left"/>
+  <xacro:mount id="camera_right"/>
+  <xacro:mount id="ultrasonic_front_left"/>
+  <xacro:mount id="ultrasonic_front_center"/>
+  <xacro:mount id="ultrasonic_front_right"/>
+  <xacro:mount id="ultrasonic_rear_left"/>
+  <xacro:mount id="ultrasonic_rear_center"/>
+  <xacro:mount id="ultrasonic_rear_right"/>
+  <xacro:mount id="ultrasonic_left"/>
+  <xacro:mount id="ultrasonic_right"/>
+</robot>
