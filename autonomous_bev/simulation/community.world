@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="community_preview">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+    <model name="unmarked_road"><static>true</static><link name="road">
+      <pose>0 0 0.01 0 0 0</pose>
+      <visual name="asphalt"><geometry><box><size>24 5 0.02</size></box></geometry><material><ambient>0.16 0.16 0.16 1</ambient></material></visual>
+    </link></model>
+    <model name="barrier"><static>true</static><link name="block">
+      <pose>7 1 0.5 0 0 0</pose>
+      <visual name="body"><geometry><box><size>1 1 1</size></box></geometry></visual>
+      <collision name="body"><geometry><box><size>1 1 1</size></box></geometry></collision>
+    </link></model>
+
+  <!-- Stationary envelope only: not a dynamics model. -->
+  <model name="bev_envelope"><static>true</static><pose>0 0 0.45 0 0 0</pose>
+    <link name="body">
+      <visual name="envelope"><geometry><box><size>3.221 1.571 0.25</size></box></geometry></visual>
+      <collision name="envelope"><geometry><box><size>3.221 1.571 0.25</size></box></geometry></collision>
+    </link>
+  </model>
+  </world>
+</sdf>

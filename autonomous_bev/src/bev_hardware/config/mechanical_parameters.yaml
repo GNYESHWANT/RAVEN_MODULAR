@@ -1,0 +1,15 @@
+length_m: 3.221
+width_m: 1.571
+wheelbase_m: 2.361
+reported_wheel_separation_m: 1.406 # TODO verify reference points
+nominal_tyre_radius_m: 0.3114 # TODO measure loaded rolling radius
+actuator_counts: {drive: 2, steering: 2, suspension: 4}
+steered_axles: null
+driven_wheels: null
+motor_protocol: null
+steering_linkage: null
+encoder_ticks_per_revolution: null
+mass_kg: null
+suspension_travel_m: null
+actuator_limits: null
+camera_extrinsics: null

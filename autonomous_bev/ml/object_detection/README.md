@@ -1,0 +1,3 @@
+# Object detection
+
+Optional offline Ultralytics workflow: install a compatible release (`pip install 'ultralytics>=8.3,<9'`) and run `python -m ml.object_detection.workflow train trusted-pretrained.pt dataset.yaml`. Use an Ultralytics-format dataset with session-independent train/val/test splits, normalized YOLO boxes and a YAML `names` mapping. Annotate local classes (including walls and obstacles) rather than assuming the pretrained label set covers them. Use `evaluate best.pt dataset.yaml` for held-out evaluation and `predict best.pt image.jpg --confidence .35` for an overlay and timing. Review dependency/model licensing before deploying. Not connected to ROS control or costmaps.

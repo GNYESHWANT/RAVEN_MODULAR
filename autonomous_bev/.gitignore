@@ -1,0 +1,10 @@
+__pycache__/
+install/
+log/
+ml/datasets/**
+!ml/datasets/**/
+!ml/datasets/**/.gitkeep
+ml/checkpoints/*
+ml/training_results/*
+!.gitkeep
+*.db

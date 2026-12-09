@@ -1,0 +1,5 @@
+<library path="bev_locked_system">
+  <class name="bev_hardware/LockedSystem" type="bev_hardware::LockedSystem" base_class_type="hardware_interface::SystemInterface">
+    <description>Rejects hardware initialisation until a real driver is integrated.</description>
+  </class>
+</library>
