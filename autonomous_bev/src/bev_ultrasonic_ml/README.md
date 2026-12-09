@@ -1,0 +1,3 @@
+# bev_ultrasonic_ml
+
+Run `ros2 launch bev_ultrasonic_ml ultrasonic_ml.launch.py ultrasonic_model_config:=/absolute/model.yaml` or enable it in `bev_bringup` ultrasonic mode. The node validates model installation ID, schema, scikit-learn version, source and live samples. It abstains on invalid/stale input, low confidence or unstable predictions. A raw `CLEAR_PATH` vote is diagnostic only: the output stays `UNKNOWN` because sparse echoes and local side geometry cannot certify a forward swept path. A confidence of zero is a sentinel for abstention, not certainty that a path is blocked. Separate class/confidence topics are diagnostic streams, not a synchronized command pair.

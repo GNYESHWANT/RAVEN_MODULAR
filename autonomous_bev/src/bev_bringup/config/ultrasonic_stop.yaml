@@ -1,0 +1,7 @@
+range_supervisor:
+  ros__parameters:
+    timeout_s: 0.5  # diagnostic default, replace from measured sweep/watchdog budget
+    measured_max_speed_mps: 0.0
+    measured_min_deceleration_mps2: 0.0
+    measured_max_latency_s: 0.0  # include sweep age, receipt/watchdog, actuation, braking onset
+    measured_stop_margin_m: 0.0
