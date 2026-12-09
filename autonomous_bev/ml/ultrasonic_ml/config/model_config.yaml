@@ -1,0 +1,10 @@
+ultrasonic_ml:
+  ros__parameters:
+    model: ''
+    configuration_id: ''
+    allow_synthetic: false
+    confidence_threshold: 0.8
+    confirm_observations: 3
+    timeout_s: 1.0  # advisory timeout, not a vehicle safety threshold
+    side_margin_m: 0.0  # unconfigured; no geometry result
+    mounts_file: ''

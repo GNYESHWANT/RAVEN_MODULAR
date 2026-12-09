@@ -1,0 +1,20 @@
+# Merge sonar_layer into the existing local costmap plugin list on a calibrated test rig.
+# Intentionally disabled. No standalone controller/Collision Monitor exists in this workspace.
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      sonar_layer:
+        plugin: nav2_costmap_2d::RangeSensorLayer
+        enabled: false
+        input_sensor_type: VARIABLE
+        clear_on_max_reading: false
+        # Configure no_readings_timeout from the measured sensor cycle before enabling.
+        topics:
+          - /ultrasonic/observations/front_left
+          - /ultrasonic/observations/front_center
+          - /ultrasonic/observations/front_right
+          - /ultrasonic/observations/rear_left
+          - /ultrasonic/observations/rear_center
+          - /ultrasonic/observations/rear_right
+          - /ultrasonic/observations/left
+          - /ultrasonic/observations/right

@@ -1,0 +1,11 @@
+configuration_id: '' # must match serial configuration; measure and publish TF separately
+# x forward, y left, yaw about +z in ROS base_link; positions measured in metres.
+mounts:
+  front_left: null
+  front_center: null
+  front_right: null
+  rear_left: null
+  rear_center: null
+  rear_right: null
+  left: null  # mapping with x_m, y_m, yaw_rad, fov_rad after measurement
+  right: null

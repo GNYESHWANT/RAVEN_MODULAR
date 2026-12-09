@@ -10,6 +10,7 @@ def select(context):
     modes = {
         'description': [('description', 'robot_description')],
         'simulation': [('bringup', 'simulation')],
+        'ultrasonic': [('bringup', 'ultrasonic_stack')],
         'calibration': [('camera', 'camera')],
         'mapping': [('localization', 'localization'), ('slam', 'visual_slam')],
         'localisation': [('localization', 'localization')],

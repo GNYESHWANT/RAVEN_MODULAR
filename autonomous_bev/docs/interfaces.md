@@ -12,3 +12,5 @@
 | `/map` | `nav_msgs/OccupancyGrid` | map frame; run either map server or SLAM publisher for this topic |
 
 TF ownership: description owns static body/sensor mounts in preview only; EKF owns `odom → base_link`; RTAB-Map owns `map → odom` in stereo mapping. When integrating calibrated sensors, replace preview geometry rather than running competing static publishers. No `/cmd_vel` subscriber forwards to hardware. There are no drive, steering or suspension command topics in this profile.
+
+The optional [ultrasonic stack](ultrasonic.md) adds the aggregate, diagnostics, perception and finite observation topics. Only one sensor adapter should publish the eight original Range streams.

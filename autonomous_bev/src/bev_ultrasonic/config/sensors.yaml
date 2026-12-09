@@ -1,0 +1,12 @@
+ultrasonic_bridge:
+  ros__parameters:
+    port: ''  # TODO persistent /dev/serial/by-id path
+    baud: 115200
+    configuration_id: ''  # TODO unique ID for this calibrated installation
+    timeout_s: 1.0  # diagnostics only; measure end-to-end latency
+    max_sweep_us: 0  # TODO measured worst-case acquisition duration
+    # Order: front_left, front_center, front_right, rear_left, rear_center, rear_right, left, right
+    frames: ['', '', '', '', '', '', '', '']
+    min_mm: [0, 0, 0, 0, 0, 0, 0, 0]
+    max_mm: [0, 0, 0, 0, 0, 0, 0, 0]
+    fov_rad: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

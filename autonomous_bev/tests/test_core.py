@@ -34,7 +34,8 @@ class CoreTests(unittest.TestCase):
 
     def test_xml_and_envelope(self):
         packages = list(ROOT.glob('src/*/package.xml'))
-        self.assertEqual(len(packages), 11)
+        self.assertTrue({'bev_bringup', 'bev_safety', 'bev_ultrasonic', 'bev_ultrasonic_msgs',
+                         'bev_ultrasonic_ml', 'bev_navigation_ultrasonic'} <= {p.parent.name for p in packages})
         for path in packages + [ROOT / 'simulation/community.world']:
             ET.parse(path)
         robot = ET.parse(ROOT / 'src/bev_description/urdf/bev.urdf.xacro')

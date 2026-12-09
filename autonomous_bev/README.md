@@ -76,3 +76,7 @@ flowchart LR
 ```
 
 See the [hardware gate checklist](docs/hardware_checklist.md). The C++ `ros2_control` plugin is a lockout stub that rejects initialization; a real driver, physical kinematics, dynamic simulation and closed-loop navigation are not implemented. No site data or pretrained checkpoint is bundled. Software monitoring does not provide an independent e-stop, and must never be the only protective system. ROS build/launch, RViz, Gazebo and hardware tests require a provisioned host and have not been run here. The synthetic ML test checks executable tensor/data/export plumbing, not field accuracy.
+
+## Arduino ultrasonic and narrow-passage perception
+
+Use the [ultrasonic operating guide](docs/ultrasonic.md) for Arduino wiring, protocol, mounting, launch and safety; the [ML workspace](ml/ultrasonic_ml/README.md) documents collection, modelling and evaluation. `mode:=ultrasonic` explicitly starts the serial bridge and independent diagnostic supervisor, with ML opt-in. No mode permits motor commands, and no sonar inference authorizes traversal.

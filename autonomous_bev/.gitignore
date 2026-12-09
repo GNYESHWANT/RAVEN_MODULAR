@@ -8,3 +8,8 @@ ml/checkpoints/*
 ml/training_results/*
 !.gitkeep
 *.db
+ml/ultrasonic_ml/models/*
+ml/ultrasonic_ml/datasets/**/*
+!ml/ultrasonic_ml/datasets/**/
+!ml/ultrasonic_ml/datasets/**/.gitkeep
+!ml/ultrasonic_ml/models/.gitkeep
